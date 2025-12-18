@@ -1,0 +1,43 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Model artifacts
+results/
+finetuned_model/
+*.pt
+*.pth
+*.bin
+*.onnx
+
+# Data files
+*.csv
+*.json
+*.parquet
+*.arrow
+data/
+datasets/
+
+# Kaggle credentials
+kaggle.json
+
+# HuggingFace cache
+.cache/
+huggingface/
+gpt2_resume_results/*
+results/
+
+# Data
+resume_set.csv
+resume_set.numbers
